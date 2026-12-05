@@ -1,0 +1,35 @@
+{
+  "id": "thzy1",
+  "name": "桃花影视",
+  "version": "1.0.1",
+  "description": "桃花影视（原桃花资源采集）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 主备域名自动切换 · 片头去广告",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "thzy1.me",
+    "thzy.me",
+    "www.thzy1.me",
+    "thm3u8.org",
+    "thm3u8.co",
+    "thm3u8.com",
+    "thm3u8.vip",
+    "aim3u8.vip",
+    "98jpg1.vip",
+    "thjpg16.vip",
+    "thjpg13.vip",
+    "thjpg14.vip",
+    "thjpg15.vip",
+    "*.thm3u8.org",
+    "*.thm3u8.co",
+    "*.aim3u8.vip",
+    "*.thjpg.vip",
+    "*.thjpg.top",
+    "*.98jpg.vip"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://thzy1.me",
+  "allowEmptyCatalog": true
+}
